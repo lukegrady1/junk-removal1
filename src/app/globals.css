@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #fffbeb;
+  --color-cream-dark: #f5f0e0;
+  --color-green: #4ade80;
+  --color-green-dark: #006d36;
+  --color-green-deep: #005e2d;
+  --color-dark: #1f2937;
+  --color-dark-light: #374151;
+  --color-surface: #f8f9ff;
+  --color-surface-container: #e6eeff;
+  --color-error: #ba1a1a;
+  --color-outline: #6d7b6d;
+
+  --font-headline: "Cooper Black", Georgia, "Times New Roman", serif;
+  --font-body: var(--font-outfit);
+
+  --radius-comic: 20px;
+  --radius-comic-sm: 12px;
+  --radius-full: 9999px;
+
+  --shadow-comic: 6px 6px 0px 0px #1f2937;
+  --shadow-comic-sm: 4px 4px 0px 0px #1f2937;
+  --shadow-comic-hover: 2px 2px 0px 0px #1f2937;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-dark);
+  font-family: var(--font-body), sans-serif;
+}
+
+.font-headline {
+  font-family: var(--font-headline), serif;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+.font-body {
+  font-family: var(--font-body), sans-serif;
+}
+
+.border-comic {
+  border: 4px solid var(--color-dark);
+}
+
+.shadow-comic {
+  box-shadow: var(--shadow-comic);
+}
+
+.shadow-comic-sm {
+  box-shadow: var(--shadow-comic-sm);
+}
+
+.shadow-comic-hover {
+  box-shadow: var(--shadow-comic-hover);
+}
+
+.comic-panel {
+  border: 4px solid var(--color-dark);
+  border-radius: var(--radius-comic);
+  box-shadow: var(--shadow-comic);
+}
+
+/* Halftone texture overlay */
+.halftone {
+  background-image: radial-gradient(circle, rgba(0, 0, 0, 0.15) 1px, transparent 1px);
+  background-size: 8px 8px;
+}
+
+.halftone-light {
+  background-image: radial-gradient(circle, rgba(0, 0, 0, 0.08) 1px, transparent 1px);
+  background-size: 6px 6px;
+}
